@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm Pedro 👋
 
-<!--
-**PedroFortaleza/PedroFortaleza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Systems student  
+💻 Studying **Quarkus** and **Angular**  
+🚀 Interested in back-end and front-end development  
+🧠 Always learning and improving my skills  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+
+- **Languages:** Java, TypeScript, HTML, CSS  
+- **Frameworks:** Angular, Quarkus  
+- **Databases:** MySQL (basic)  
+- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA  
+
+---
+
+⭐ Always building projects and learning new technologies
