@@ -10,7 +10,7 @@
 ## 🛠️ Technologies & Tools
 
 - **Languages:** Java, TypeScript, HTML, CSS  
-- **Frameworks:** Angular, Quarkus  
+- **Frameworks:** Angular, Quarkus, Spring Boot, React
 - **Databases:** MySQL (basic)  
 - **Tools:** Git, GitHub, VS Code, IntelliJ IDEA  
 
