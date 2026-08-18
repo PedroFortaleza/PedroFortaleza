@@ -1,19 +1,18 @@
-# Hello, I'm Pedro 👋
+# Hello, I'm Pedro
 
-🎓 Information Systems student  
-💻 Studying **Quarkus** and **Angular**  
-🚀 Interested in back-end and front-end development  
-🧠 Always learning and improving my skills  
+ Information Systems student   
+ Interested in back-end and front-end development  
+ Always learning and improving my skills  
 
 ---
 
-## 🛠️ Technologies & Tools
+##  Technologies & Tools
 
 - **Languages:** Java, TypeScript, HTML, CSS  
-- **Frameworks:** Angular, Quarkus, Spring Boot, React
+- **Frameworks:** Angular, Quarkus, Spring Boot, React, Next.js
 - **Databases:** MySQL (basic)  
 - **Tools:** Git, GitHub, VS Code, IntelliJ IDEA  
 
 ---
 
-⭐ Always building projects and learning new technologies
+ Always building projects and learning new technologies
